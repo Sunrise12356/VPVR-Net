@@ -1,0 +1,1754 @@
+{
+  "train_count": 348,
+  "val_count": 86,
+  "train_by_source": {
+    "hepaticvessel": 243,
+    "ircad": 16,
+    "lits": 89
+  },
+  "val_by_source": {
+    "hepaticvessel": 60,
+    "ircad": 4,
+    "lits": 22
+  },
+  "train_cases": [
+    {
+      "case_id": "hepatic_002",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_004",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_005",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_007",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_008",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_010",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_011",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_016",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_019",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_020",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_023",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_025",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_027",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_028",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_029",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_032",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_033",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_039",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_040",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_042",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_044",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_046",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_049",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_050",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_051",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_057",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_059",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_061",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_065",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_066",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_067",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_068",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_070",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_071",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_072",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_075",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_077",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_079",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_080",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_081",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_082",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_083",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_084",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_086",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_087",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_088",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_091",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_092",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_094",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_096",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_097",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_098",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_104",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_110",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_111",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_112",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_113",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_115",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_116",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_117",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_119",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_121",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_123",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_125",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_128",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_129",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_131",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_133",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_136",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_138",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_139",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_141",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_145",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_146",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_147",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_148",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_151",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_154",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_157",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_158",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_160",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_161",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_163",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_164",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_166",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_167",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_171",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_173",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_174",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_175",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_177",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_179",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_183",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_184",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_186",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_189",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_192",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_193",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_195",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_196",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_197",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_199",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_200",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_201",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_203",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_206",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_208",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_209",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_211",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_213",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_214",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_215",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_217",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_218",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_219",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_221",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_222",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_223",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_224",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_225",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_227",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_229",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_230",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_231",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_235",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_237",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_240",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_242",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_244",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_246",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_248",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_255",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_256",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_259",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_262",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_263",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_265",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_266",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_269",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_270",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_271",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_272",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_274",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_275",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_278",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_280",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_281",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_282",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_284",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_286",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_287",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_290",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_291",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_293",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_294",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_296",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_297",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_299",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_300",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_303",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_305",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_307",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_308",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_309",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_314",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_318",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_321",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_322",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_324",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_325",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_329",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_330",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_332",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_333",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_335",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_336",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_338",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_341",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_344",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_345",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_348",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_349",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_350",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_356",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_358",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_359",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_361",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_362",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_367",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_368",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_369",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_371",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_372",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_373",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_374",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_375",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_378",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_379",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_382",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_383",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_384",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_385",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_386",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_388",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_389",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_391",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_393",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_397",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_398",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_400",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_401",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_404",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_406",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_407",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_408",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_409",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_411",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_412",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_416",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_419",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_422",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_423",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_425",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_427",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_429",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_431",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_432",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_433",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_434",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_437",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_438",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_440",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_441",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_443",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_444",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_445",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_446",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_447",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_453",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_454",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_455",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_456",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_458",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "ircad_01",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_02",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_03",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_06",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_07",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_08",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_09",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_10",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_11",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_12",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_14",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_15",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_16",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_18",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_19",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_20",
+      "source": "ircad"
+    },
+    {
+      "case_id": "lits_000",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_001",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_002",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_004",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_005",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_006",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_007",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_008",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_010",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_011",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_012",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_013",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_014",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_015",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_016",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_018",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_019",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_020",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_021",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_022",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_023",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_026",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_027",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_048",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_049",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_050",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_052",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_053",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_054",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_058",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_059",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_061",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_062",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_063",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_064",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_065",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_066",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_068",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_070",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_071",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_072",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_073",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_074",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_076",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_077",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_078",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_079",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_081",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_082",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_083",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_085",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_086",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_087",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_089",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_091",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_092",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_094",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_095",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_096",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_097",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_098",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_100",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_101",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_102",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_103",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_104",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_105",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_106",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_107",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_108",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_109",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_110",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_111",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_113",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_114",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_115",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_116",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_118",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_119",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_120",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_121",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_122",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_123",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_125",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_126",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_127",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_128",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_129",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_130",
+      "source": "lits"
+    }
+  ],
+  "val_cases": [
+    {
+      "case_id": "hepatic_001",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_013",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_018",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_022",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_026",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_030",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_031",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_052",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_053",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_058",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_062",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_078",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_085",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_089",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_090",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_093",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_100",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_102",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_103",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_108",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_124",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_127",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_132",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_137",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_140",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_142",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_144",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_150",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_159",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_165",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_172",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_178",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_181",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_185",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_194",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_198",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_207",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_210",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_233",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_234",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_236",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_238",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_245",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_258",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_268",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_279",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_285",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_289",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_319",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_320",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_323",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_327",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_340",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_353",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_363",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_396",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_402",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_420",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_424",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "hepatic_442",
+      "source": "hepaticvessel"
+    },
+    {
+      "case_id": "ircad_04",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_05",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_13",
+      "source": "ircad"
+    },
+    {
+      "case_id": "ircad_17",
+      "source": "ircad"
+    },
+    {
+      "case_id": "lits_003",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_009",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_017",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_024",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_025",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_051",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_055",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_056",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_057",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_060",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_067",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_069",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_075",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_080",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_084",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_088",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_090",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_093",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_099",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_112",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_117",
+      "source": "lits"
+    },
+    {
+      "case_id": "lits_124",
+      "source": "lits"
+    }
+  ]
+}

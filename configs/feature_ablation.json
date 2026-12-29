@@ -1,0 +1,9 @@
+{
+  "cases": [{"case_id": "ircad_01", "fold": 2}, {"case_id": "ircad_04", "fold": 3}],
+  "methods": [
+    {"variant": "baseline", "label": "Swin UNETR", "runs_dir": "runs_swin_confirmation_200x150_seed2026"},
+    {"variant": "vasr_spatial_only", "label": "Spatial only", "runs_dir": "runs_swin_confirmation_200x150_seed2026"},
+    {"variant": "vasr_vsp_no_aux", "label": "Without auxiliary supervision", "runs_dir": "runs_vsp_confirmation_200x150_seed2026"},
+    {"variant": "vasr_vsp", "label": "VPVR-Net", "runs_dir": "runs_vsp_confirmation_200x150_seed2026"}
+  ]
+}

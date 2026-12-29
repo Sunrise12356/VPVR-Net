@@ -1,0 +1,15 @@
+{
+  "reference": "vasr_vsp",
+  "source": "ircad",
+  "number_of_cases": 3,
+  "output_dir": "results/qualitative_comparison_7models",
+  "methods": [
+    {"variant": "unet3d", "label": "3D U-Net", "runs_dir": "runs_comparison_5fold_200x150_seed2026"},
+    {"variant": "segresnet", "label": "SegResNet", "runs_dir": "runs_external_baselines_200x150_seed2026"},
+    {"variant": "nnunetv2", "label": "nnU-Net v2\nPlainConvUNet", "runs_dir": "runs_comparison_5fold_200x150_seed2026"},
+    {"variant": "unetr", "label": "UNETR", "runs_dir": "runs_comparison_5fold_200x150_seed2026"},
+    {"variant": "baseline", "label": "Swin UNETR", "runs_dir": "runs_swin_confirmation_200x150_seed2026"},
+    {"variant": "mednext_s", "label": "MedNeXt-S", "runs_dir": "runs_comparison_5fold_200x150_seed2026"},
+    {"variant": "vasr_vsp", "label": "VPVR-Net", "runs_dir": "runs_vsp_confirmation_200x150_seed2026"}
+  ]
+}

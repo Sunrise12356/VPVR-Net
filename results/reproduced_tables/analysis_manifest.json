@@ -1,0 +1,16 @@
+{
+  "input_sha256": "0a6fb4760ab8a254abf6c5833475e83d28117e63f993459a13e3a122f3aed056",
+  "seed": 2026,
+  "bootstrap_samples": 20000,
+  "wilcoxon": "scipy.stats.wilcoxon, two-sided, method=auto",
+  "holm_family": "Six retained comparators, separately for each Dice endpoint",
+  "stream_ids": {
+    "baseline": 0,
+    "unet3d": 1,
+    "segresnet": 2,
+    "nnunetv2": 4,
+    "unetr": 5,
+    "mednext_s": 6
+  },
+  "score": "raw; case-visible Mean Dice is not the mean of class aggregate means"
+}

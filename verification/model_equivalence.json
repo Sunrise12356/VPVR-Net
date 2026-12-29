@@ -1,0 +1,64 @@
+{
+  "scope": "CPU; compact reference comparison; optional actual checkpoint load",
+  "paper_variants": [
+    "baseline",
+    "vasr_spatial_only",
+    "vasr_vsp",
+    "vasr_vsp_no_aux",
+    "unet3d",
+    "segresnet",
+    "nnunetv2",
+    "unetr",
+    "mednext_s"
+  ],
+  "tests": [
+    {
+      "variant": "baseline",
+      "state_and_initialization_equal": true,
+      "eval_logits_max_abs_diff": 0.0,
+      "training_loss_and_gradients_checked": false
+    },
+    {
+      "variant": "vasr_spatial_only",
+      "state_and_initialization_equal": true,
+      "eval_logits_max_abs_diff": 0.0,
+      "training_loss_and_gradients_checked": false
+    },
+    {
+      "variant": "vasr_vsp",
+      "state_and_initialization_equal": true,
+      "eval_logits_max_abs_diff": 0.0,
+      "training_loss_and_gradients_checked": true
+    },
+    {
+      "variant": "vasr_vsp_no_aux",
+      "state_and_initialization_equal": true,
+      "eval_logits_max_abs_diff": 0.0,
+      "training_loss_and_gradients_checked": false
+    },
+    {
+      "variant": "vasr_vsp",
+      "trained_checkpoint_strict_load": true,
+      "finite_output_shape": [
+        1,
+        3,
+        64,
+        64,
+        64
+      ],
+      "checkpoint_epoch": 200
+    },
+    {
+      "variant": "vasr_spatial_only",
+      "trained_checkpoint_strict_load": true,
+      "finite_output_shape": [
+        1,
+        3,
+        64,
+        64,
+        64
+      ],
+      "checkpoint_epoch": 200
+    }
+  ]
+}

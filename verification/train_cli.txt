@@ -1,0 +1,28 @@
+usage: train.py [-h] [--config CONFIG] [--seed SEED]
+                [--cuda-device CUDA_DEVICE]
+                [--variant {baseline,vasr_spatial_only,vasr_vsp,vasr_vsp_no_aux,unet3d,segresnet,nnunetv2,unetr,mednext_s}]
+                [--fold FOLD] [--epochs EPOCHS]
+                [--steps-per-epoch STEPS_PER_EPOCH]
+                [--val-interval VAL_INTERVAL] [--use-checkpoint {true,false}]
+                [--samples-per-volume SAMPLES_PER_VOLUME]
+                [--patches-per-volume PATCHES_PER_VOLUME]
+                [--output-dir OUTPUT_DIR] [--resume RESUME]
+
+Train LVT segmentation models with partial-label masking.
+
+options:
+  -h, --help            show this help message and exit
+  --config CONFIG       Path to YAML config.
+  --seed SEED
+  --cuda-device CUDA_DEVICE
+                        CUDA device index, e.g. 1 for the second GPU.
+  --variant {baseline,vasr_spatial_only,vasr_vsp,vasr_vsp_no_aux,unet3d,segresnet,nnunetv2,unetr,mednext_s}
+  --fold FOLD
+  --epochs EPOCHS
+  --steps-per-epoch STEPS_PER_EPOCH
+  --val-interval VAL_INTERVAL
+  --use-checkpoint {true,false}
+  --samples-per-volume SAMPLES_PER_VOLUME
+  --patches-per-volume PATCHES_PER_VOLUME
+  --output-dir OUTPUT_DIR
+  --resume RESUME       Optional checkpoint path.

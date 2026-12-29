@@ -1,0 +1,120 @@
+seed: 2026
+data_root: data
+output_dir: runs_vsp_confirmation_200x150_seed2026
+runtime:
+  cuda_device: 1
+  cudnn_benchmark: true
+  allow_tf32: true
+  matmul_precision: high
+classes:
+  names:
+  - liver
+  - vessel
+  - tumor
+  num_classes: 3
+splits:
+  num_folds: 5
+  fold: 1
+  exclude_lits_overlap_with_ircad: true
+model:
+  variant: vasr_vsp
+  in_channels: 1
+  out_channels: 3
+  feature_size: 24
+  depths:
+  - 2
+  - 2
+  - 2
+  - 2
+  num_heads:
+  - 3
+  - 6
+  - 12
+  - 24
+  window_size: 7
+  patch_size: 2
+  norm_name: instance
+  use_checkpoint: false
+  vasr_reduction: 4
+  vessel_prior_residual_scale_init: 0.0
+  vessel_prior_max_residual_scale: 0.3
+data:
+  roi_size:
+  - 128
+  - 128
+  - 96
+  target_spacing:
+  - 1.0
+  - 1.0
+  - 1.0
+  batch_size: 1
+  num_workers: 0
+  samples_per_volume: 2
+  foreground_pos_ratio: 0.5
+  crop:
+    label_strategy: tumor_biased
+    tumor_focus_prob: 0.35
+  pin_memory: true
+  cache_dataset: true
+  cache_dir: cache/monai_persistent_1mm_context_balanced_v1
+  patch_cache:
+    enabled: true
+    cache_dir: cache/patches_128x128x96_context_balanced_v1
+    patches_per_volume: 32
+    batch_size: 2
+intensity:
+  window_center: 50.0
+  window_width: 400.0
+  random_window_prob: 0.3
+  random_center_range:
+  - -80.0
+  - 180.0
+  random_width_range:
+  - 120.0
+  - 520.0
+augmentation:
+  random_affine_prob: 0.2
+  rotate_range_degrees: 30.0
+  scale_range: 0.3
+  flip_prob: 0.5
+loss:
+  bce_weight: 1.0
+  dice_weight: 1.0
+  smooth: 1.0e-05
+  class_loss_weights:
+  - 1.0
+  - 1.0
+  - 1.5
+vessel_prior_aux:
+  enabled: true
+  variants:
+  - vasr_vsp
+  weight: 0.1
+  bce_weight: 0.5
+  dice_weight: 1.0
+train:
+  epochs: 200
+  steps_per_epoch: 150
+  val_interval: 20
+  lr: 0.0001
+  weight_decay: 1.0e-05
+  warmup_epochs: 10
+  amp: true
+  grad_clip_norm: 12.0
+  save_last: true
+early_stop:
+  enabled: false
+  monitor: mean_dice
+  mode: max
+  patience: 12
+  min_delta: 0.0005
+infer:
+  sw_batch_size: 2
+  overlap: 0.5
+  threshold: 0.5
+evaluation:
+  surface_tolerance_mm:
+    liver: 3.0
+    vessel: 1.0
+    tumor: 2.0
+  near_vessel_distance_mm: 5.0

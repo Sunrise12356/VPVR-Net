@@ -1,0 +1,148 @@
+seed: 2026
+data_root: data
+output_dir: runs_external_baselines_200x150_seed2026
+runtime:
+  cuda_device: 1
+  cudnn_benchmark: true
+  allow_tf32: true
+  matmul_precision: high
+classes:
+  names:
+  - liver
+  - vessel
+  - tumor
+  num_classes: 3
+splits:
+  num_folds: 5
+  fold: 2
+  exclude_lits_overlap_with_ircad: true
+model:
+  variant: segresnet
+  in_channels: 1
+  out_channels: 3
+  use_checkpoint: false
+  segresnet_init_filters: 32
+  segresnet_blocks_down:
+  - 1
+  - 2
+  - 2
+  - 4
+  segresnet_blocks_up:
+  - 1
+  - 1
+  - 1
+  segresnet_act: RELU
+  segresnet_norm: INSTANCE
+  segresnet_dropout_prob: null
+  segresnet_upsample_mode: deconv
+  unet3d_channels:
+  - 32
+  - 64
+  - 128
+  - 256
+  - 320
+  unet3d_strides:
+  - 2
+  - 2
+  - 2
+  - 2
+  unet3d_num_res_units: 0
+  unet3d_act: PRELU
+  unet3d_norm: INSTANCE
+  unet3d_dropout: 0.0
+data:
+  roi_size:
+  - 128
+  - 128
+  - 96
+  target_spacing:
+  - 1.0
+  - 1.0
+  - 1.0
+  batch_size: 1
+  num_workers: 0
+  samples_per_volume: 2
+  foreground_pos_ratio: 0.5
+  crop:
+    label_strategy: tumor_biased
+    tumor_focus_prob: 0.35
+  pin_memory: true
+  cache_dataset: true
+  cache_dir: cache/monai_persistent_1mm_context_balanced_v1
+  patch_cache:
+    enabled: true
+    cache_dir: cache/patches_128x128x96_context_balanced_v1
+    patches_per_volume: 32
+    batch_size: 2
+intensity:
+  window_center: 50.0
+  window_width: 400.0
+  random_window_prob: 0.3
+  random_center_range:
+  - -80.0
+  - 180.0
+  random_width_range:
+  - 120.0
+  - 520.0
+augmentation:
+  random_affine_prob: 0.2
+  rotate_range_degrees: 30.0
+  scale_range: 0.3
+  flip_prob: 0.5
+loss:
+  bce_weight: 1.0
+  dice_weight: 1.0
+  smooth: 1.0e-05
+  class_loss_weights:
+  - 1.0
+  - 1.0
+  - 1.5
+aux_boundary:
+  enabled: true
+  variants:
+  - tce_aux_vasr
+  weight: 0.2
+  bce_weight: 0.5
+  dice_weight: 1.0
+  class_loss_weights:
+  - 1.0
+  - 1.5
+complementary_loss:
+  enabled: true
+  variants:
+  - tce_csg_vasr
+  weight: 0.02
+  detach_structure: true
+tumor_presence_loss:
+  enabled: true
+  variants:
+  - lvctr
+  - vasr_lvctr
+  weight: 0.1
+  focal_gamma: 2.0
+train:
+  epochs: 200
+  steps_per_epoch: 150
+  val_interval: 20
+  lr: 0.0001
+  weight_decay: 1.0e-05
+  warmup_epochs: 10
+  amp: true
+  grad_clip_norm: 12.0
+  save_last: true
+early_stop:
+  enabled: true
+  monitor: mean_dice
+  mode: max
+  patience: 12
+  min_delta: 0.0005
+infer:
+  sw_batch_size: 2
+  overlap: 0.5
+  threshold: 0.5
+evaluation:
+  surface_tolerance_mm:
+    liver: 3.0
+    vessel: 1.0
+    tumor: 2.0
+  near_vessel_distance_mm: 5.0
