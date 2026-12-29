@@ -5,8 +5,8 @@ __pycache__/
 *.npz
 *.nii
 *.nii.gz
-data/
-cache/
+/data/
+/cache/
 *.log
 third_party/MedNeXt/
 .idea/
