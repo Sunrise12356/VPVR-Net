@@ -11,11 +11,21 @@ METRIC_FIELDS = ("mean_dice", "dice_liver", "dice_vessel", "dice_tumor", "val_lo
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Summarize best fold metrics from metrics.csv files.")
-    parser.add_argument("--runs-dir", default="runs", help="Root output directory containing variant/fold_x folders.")
-    parser.add_argument("--output-dir", default=None, help="Directory for summary CSV/Markdown files.")
+    parser = argparse.ArgumentParser(
+        description="Summarize best fold metrics from metrics.csv files."
+    )
+    parser.add_argument(
+        "--runs-dir",
+        default="runs",
+        help="Root output directory containing variant/fold_x folders.",
+    )
+    parser.add_argument(
+        "--output-dir", default=None, help="Directory for summary CSV/Markdown files."
+    )
     parser.add_argument("--variants", nargs="*", default=None, help="Optional variants to include.")
-    parser.add_argument("--folds", nargs="*", type=int, default=None, help="Optional folds to include.")
+    parser.add_argument(
+        "--folds", nargs="*", type=int, default=None, help="Optional folds to include."
+    )
     return parser.parse_args()
 
 
@@ -40,7 +50,9 @@ def main() -> None:
     print(f"  {(output_dir / 'summary.md').resolve()}")
 
 
-def collect_best_rows(runs_dir: Path, variants: list[str] | None, folds: list[int] | None) -> list[dict[str, object]]:
+def collect_best_rows(
+    runs_dir: Path, variants: list[str] | None, folds: list[int] | None
+) -> list[dict[str, object]]:
     variant_filter = set(variants) if variants else None
     fold_filter = set(folds) if folds else None
     rows: list[dict[str, object]] = []

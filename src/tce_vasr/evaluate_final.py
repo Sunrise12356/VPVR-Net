@@ -44,7 +44,9 @@ COUNT_NAMES = (
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Evaluate final 5-fold checkpoints with overlap and boundary metrics.")
+    parser = argparse.ArgumentParser(
+        description="Evaluate final 5-fold checkpoints with overlap and boundary metrics."
+    )
     parser.add_argument("--runs-dir", default="runs_final_5fold")
     parser.add_argument("--output-dir", default=None)
     parser.add_argument("--variants", nargs="*", default=list(DEFAULT_VARIANTS))
@@ -74,7 +76,9 @@ def parse_args() -> argparse.Namespace:
         default=10.0,
         help="Liver-support dilation margin used by liver_lcc_hierarchy.",
     )
-    parser.add_argument("--max-cases", type=int, default=None, help="Optional smoke-test limit per fold.")
+    parser.add_argument(
+        "--max-cases", type=int, default=None, help="Optional smoke-test limit per fold."
+    )
     parser.add_argument("--overwrite", action="store_true")
     return parser.parse_args()
 
@@ -96,7 +100,9 @@ def main() -> None:
     if completed:
         print(f"Resume enabled: found {len(completed)} completed case(s) in {per_case_path}.")
     device: torch.device | None = None
-    warnings.filterwarnings("ignore", message="Using a non-tuple sequence for multidimensional indexing.*")
+    warnings.filterwarnings(
+        "ignore", message="Using a non-tuple sequence for multidimensional indexing.*"
+    )
     warnings.filterwarnings("ignore", message=".*always_return_as_numpy.*", category=FutureWarning)
 
     for variant in args.variants:
@@ -129,7 +135,9 @@ def main() -> None:
                 )
             ]
             if not val_samples:
-                print(f"Skipping completed evaluation: {variant} fold{fold} ({total_cases}/{total_cases} cases).")
+                print(
+                    f"Skipping completed evaluation: {variant} fold{fold} ({total_cases}/{total_cases} cases)."
+                )
                 del checkpoint
                 continue
             if len(val_samples) < total_cases:
@@ -143,7 +151,11 @@ def main() -> None:
             model.load_state_dict(checkpoint["model"])
             del checkpoint
             model.eval()
-            threshold = float(args.threshold if args.threshold is not None else config["infer"].get("threshold", 0.5))
+            threshold = float(
+                args.threshold
+                if args.threshold is not None
+                else config["infer"].get("threshold", 0.5)
+            )
             tolerances = get_surface_tolerances(config)
             near_distance = float(config.get("evaluation", {}).get("near_vessel_distance_mm", 5.0))
             spacing = tuple(float(x) for x in config["data"]["target_spacing"])
@@ -200,7 +212,9 @@ def main() -> None:
 def build_val_samples(config: dict[str, Any]) -> list[dict[str, Any]]:
     samples = collect_samples(
         config["data_root"],
-        exclude_lits_overlap_with_ircad=bool(config["splits"].get("exclude_lits_overlap_with_ircad", True)),
+        exclude_lits_overlap_with_ircad=bool(
+            config["splits"].get("exclude_lits_overlap_with_ircad", True)
+        ),
     )
     _, val_samples = make_fold_split(
         samples,
@@ -216,7 +230,9 @@ def build_eval_loader(
     config: dict[str, Any],
 ) -> DataLoader:
     cache_dir = Path(config["data"].get("cache_dir", "cache/monai_persistent")) / "val"
-    dataset = PersistentDataset(val_samples, transform=build_val_transform(config), cache_dir=cache_dir)
+    dataset = PersistentDataset(
+        val_samples, transform=build_val_transform(config), cache_dir=cache_dir
+    )
     return DataLoader(dataset, batch_size=1, shuffle=False, num_workers=0, pin_memory=True)
 
 
@@ -278,7 +294,9 @@ def evaluate_case(
             "source": source,
             "threshold": threshold,
             "postprocess": mode,
-            "hierarchy_margin_mm": hierarchy_margin_mm if mode == "liver_lcc_hierarchy" else math.nan,
+            "hierarchy_margin_mm": (
+                hierarchy_margin_mm if mode == "liver_lcc_hierarchy" else math.nan
+            ),
         }
         supervised_dice: list[float] = []
         for class_index, class_name in enumerate(CLASS_NAMES):
@@ -452,7 +470,10 @@ def boundary_metrics(
     total_points = pred_to_truth.size + truth_to_pred.size
     assd = float((pred_to_truth.sum() + truth_to_pred.sum()) / total_points)
     nsd = float(
-        (np.count_nonzero(pred_to_truth <= tolerance_mm) + np.count_nonzero(truth_to_pred <= tolerance_mm))
+        (
+            np.count_nonzero(pred_to_truth <= tolerance_mm)
+            + np.count_nonzero(truth_to_pred <= tolerance_mm)
+        )
         / total_points
     )
     return float(hd95), float(assd), float(nsd)

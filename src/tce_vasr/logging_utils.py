@@ -33,7 +33,9 @@ def count_parameters(model: torch.nn.Module) -> tuple[int, int]:
 class MetricLogger:
     """Write epoch metrics to CSV and JSONL for later plotting."""
 
-    def __init__(self, csv_path: str | Path, jsonl_path: str | Path | None = None, append: bool = True) -> None:
+    def __init__(
+        self, csv_path: str | Path, jsonl_path: str | Path | None = None, append: bool = True
+    ) -> None:
         self.csv_path = Path(csv_path)
         self.jsonl_path = Path(jsonl_path) if jsonl_path is not None else None
         self.csv_path.parent.mkdir(parents=True, exist_ok=True)

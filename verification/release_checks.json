@@ -1,5 +1,5 @@
 {
-  "scope": "Manuscript v34 based on v29; no manuscript edits",
+  "scope": "VPVR-Net reproducibility checks",
   "paper_configurations": 9,
   "training_metadata_records": 45,
   "raw_evaluation_rows": 3906,
@@ -23,5 +23,5 @@
     "evaluate_final"
   ],
   "privacy_scan": "No detected local absolute paths, raw images, private keys or common GitHub token patterns in selected release files",
-  "publication_status": "Review candidate only; not uploaded; license and GitHub owner pending"
+  "publication_status": "Local verification complete; author release review and code license pending"
 }

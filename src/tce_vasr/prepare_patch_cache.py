@@ -27,7 +27,9 @@ def main() -> None:
     apply_torch_runtime_settings(config)
     samples = collect_samples(
         config["data_root"],
-        exclude_lits_overlap_with_ircad=bool(config["splits"].get("exclude_lits_overlap_with_ircad", True)),
+        exclude_lits_overlap_with_ircad=bool(
+            config["splits"].get("exclude_lits_overlap_with_ircad", True)
+        ),
     )
     prepare_patch_cache(samples, config, force=args.force, max_cases=args.max_cases)
 

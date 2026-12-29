@@ -130,9 +130,7 @@ def load_variant(path: Path, variant: str) -> pd.DataFrame:
     missing = required.difference(frame.columns)
     if missing:
         raise ValueError(f"{path} is missing columns: {sorted(missing)}")
-    frame = frame.loc[
-        frame["variant"].eq(variant) & frame["postprocess"].eq("raw")
-    ].copy()
+    frame = frame.loc[frame["variant"].eq(variant) & frame["postprocess"].eq("raw")].copy()
     keys = ["fold", "case_id", "source"]
     if frame.duplicated(keys).any():
         raise ValueError(f"Duplicate paired keys in {path} for variant={variant}.")
@@ -141,9 +139,7 @@ def load_variant(path: Path, variant: str) -> pd.DataFrame:
     return frame.sort_values(keys).reset_index(drop=True)
 
 
-def load_paired_data(
-    baseline_path: Path, vsp_path: Path
-) -> tuple[pd.DataFrame, pd.DataFrame]:
+def load_paired_data(baseline_path: Path, vsp_path: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
     baseline = load_variant(baseline_path, "baseline")
     no_aux = load_variant(vsp_path, "vasr_vsp_no_aux")
     full = load_variant(vsp_path, "vasr_vsp")
@@ -152,9 +148,7 @@ def load_paired_data(
     paired = baseline[keep].merge(
         no_aux[keep], on=keys, how="inner", suffixes=("_baseline", "_no_aux"), validate="one_to_one"
     )
-    paired = paired.merge(
-        full[keep], on=keys, how="inner", validate="one_to_one"
-    )
+    paired = paired.merge(full[keep], on=keys, how="inner", validate="one_to_one")
     paired = paired.rename(
         columns={
             "tumor_vessel_group": "tumor_vessel_group_full",
@@ -398,7 +392,9 @@ def make_figure3(
     source_labels = {"lits": "LiTS", "hepaticvessel": "HepaticVessel", "ircad": "3D-IRCADb"}
     source_plot = []
     for source_name in source_order:
-        values = paired.loc[paired["source"].eq(source_name), "delta_mean_dice"].dropna().to_numpy(float)
+        values = (
+            paired.loc[paired["source"].eq(source_name), "delta_mean_dice"].dropna().to_numpy(float)
+        )
         mean, low, high, n = bootstrap_mean_ci(
             values,
             samples=samples,
@@ -437,7 +433,10 @@ def make_figure3(
     ax_c.axvline(0, color=ZERO, linewidth=0.8, linestyle="--")
     ax_c.set_yticks(
         y,
-        [f"{source_labels[name]} (n={source_plot[idx][3]})" for idx, name in enumerate(source_order)],
+        [
+            f"{source_labels[name]} (n={source_plot[idx][3]})"
+            for idx, name in enumerate(source_order)
+        ],
     )
     ax_c.set_xlabel("Paired Mean Dice difference (pp)")
     ax_c.set_title("Effects by data source")
@@ -448,9 +447,11 @@ def make_figure3(
     rng = np.random.default_rng(stable_seed(seed, "figure3:subgroup:jitter"))
     groups = ("near", "far")
     for xpos, group in enumerate(groups):
-        values_raw = paired.loc[
-            paired["tumor_vessel_group"].eq(group), "delta_dice_tumor"
-        ].dropna().to_numpy(float)
+        values_raw = (
+            paired.loc[paired["tumor_vessel_group"].eq(group), "delta_dice_tumor"]
+            .dropna()
+            .to_numpy(float)
+        )
         mean, low, high, n = bootstrap_mean_ci(
             values_raw,
             samples=samples,
@@ -481,9 +482,11 @@ def make_figure3(
             capsize=2.5,
             zorder=5,
         )
-        for case_id, value in paired.loc[
-            paired["tumor_vessel_group"].eq(group), ["case_id", "delta_dice_tumor"]
-        ].dropna().itertuples(index=False):
+        for case_id, value in (
+            paired.loc[paired["tumor_vessel_group"].eq(group), ["case_id", "delta_dice_tumor"]]
+            .dropna()
+            .itertuples(index=False)
+        ):
             subgroup_rows.append(
                 {
                     "group": group,

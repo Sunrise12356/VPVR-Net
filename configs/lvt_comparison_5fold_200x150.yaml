@@ -1,4 +1,4 @@
-# Paper-scoped entry config; original run configs are archived separately.
+# Comparison configuration; per-fold training configurations are stored with the run records.
 seed: 2026
 data_root: data
 output_dir: runs_comparison_5fold_200x150_seed2026

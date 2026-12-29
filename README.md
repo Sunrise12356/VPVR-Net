@@ -3,8 +3,8 @@
 Voxel affinity and progressive vessel-semantic recalibration for joint
 liver-vessel-tumor segmentation from partially labeled abdominal CT.
 
-This candidate is scoped to manuscript v34 (based on v29, with annotated minor
-corrections and a Discussion). It is not the complete historical research workspace.
+This repository contains the models, experiment records and analysis scripts
+used in the study.
 
 ## Included experiments
 
@@ -21,24 +21,23 @@ each with five folds, seed 2026, 200 epochs and 150 training steps per epoch.
 | Full VPVR-Net | `vasr_vsp` |
 | External comparators | `unet3d`, `segresnet`, `nnunetv2`, `unetr`, `mednext_s` |
 
-The historical package name `tce_vasr` and Swin adapter class name are retained
-for compatibility, not as additional experimental methods. The nnU-Net comparator
-is the PlainConvUNet architecture retrained with our shared protocol, not the
-full self-configuring nnU-Net pipeline.
+The package name `tce_vasr` and the Swin adapter class name are retained for
+checkpoint compatibility. The nnU-Net comparator is PlainConvUNet retrained
+under the shared protocol, rather than the full self-configuring nnU-Net pipeline.
 
 ## Source provenance and validation
 
-Training, losses, model operations, data handling and final evaluation derive
-from the downloaded server snapshot. Disabled trial branches were removed from
-the adapter and training driver. State-dict names and retained operation order
-are unchanged. The later local validation-aggregation option was NOT imported.
-Final feature and qualitative rendering and statistical plots come from the local
-paper workflow. `PROVENANCE.json` and `verification/` record these distinctions.
+Training and evaluation code follows the archived experiment implementation.
+Unused model branches were removed while preserving parameter names and the
+operation order of the included models. Statistical analysis and figure scripts
+were added after the training experiments. File origins and validation results
+are recorded in `PROVENANCE.json` and `verification/`.
 
 Original per-fold configurations, split summaries and metrics are retained under
 the historical run-directory names. Inactive keys in these archival configs record
-the actual runs; they do not enable additional models in the paper-scoped factory.
-The ordinary `configs/` entry points remove inactive trial-only settings.
+the actual runs. They do not enable additional models in the model factory.
+The entry-point configurations in `configs/` contain the settings needed for
+the included experiments.
 
 ## Installation
 
@@ -59,10 +58,10 @@ powershell -ExecutionPolicy Bypass -File scripts/setup_external_comparison_model
 The setup pins dynamic-network-architectures 0.4.4 and MedNeXt commit
 `0b78ed869fbd1cc2fd38754d2f8519f1b72d43ba`. MedNeXt imports as
 `nnunet_mednext`, while its installed distribution is `mednextv1`.
-The recorded CURRENT server environment is Python 3.10.19, PyTorch 2.9.1+cu128,
-MONAI 1.5.2; this is not a verified historical dependency lock. The clean CPU
-validation environment is documented separately. Bitwise agreement is asserted
-only for the tested configurations within the same validation environment.
+The captured server environment uses Python 3.10.19, PyTorch 2.9.1+cu128 and
+MONAI 1.5.2. This capture does not establish the exact package versions at
+training time. The CPU verification environment is recorded separately;
+bitwise comparisons apply within that environment.
 
 On Linux, obtain the same external architecture source with:
 
@@ -94,8 +93,8 @@ Outputs have independent liver/vessel/tumor sigmoid channels; they are not a
 mutually exclusive softmax label map. Visibility is LiTS [1,0,1], HepaticVessel
 [0,1,1], IRCAD [1,1,1]. LiTS cases 28-47 are excluded to avoid overlap with IRCAD.
 Check discovery against the saved case IDs: 111 LiTS, 303 HepaticVessel, 20 IRCAD.
-Conversion from source datasets to this NIfTI layout is a preparation prerequisite,
-not a newly validated automatic conversion pipeline in this release.
+Convert the source data to this NIfTI layout before running the loader.
+Automatic source-data conversion is not included.
 
 ## Reproduce a training fold
 
@@ -131,12 +130,14 @@ python scripts/plot_real_data_figures_2_3.py --baseline-dir results/baseline --v
 ```
 
 `results/paper_raw_per_case.csv` contains 434 cases for each of nine configurations.
-Mean Dice is NOT the arithmetic mean of the three aggregate class Dice values.
+Mean Dice averages the visible-class Dice within each case, then averages
+across cases. It is not the mean of the three aggregate class Dice values.
 The plot script retains historical Figure2/Figure3 filenames; they correspond to
 manuscript Figures 3 and 4 after insertion of the feature-ablation figure.
 Cross-method Holm correction is applied within each endpoint over the six
 retained comparators. Historical per-comparator bootstrap streams are retained.
-Both the numeric comparison outputs and manuscript-rounding checks are recorded.
+Verification reports include the numerical outputs and their agreement with
+the values reported in the manuscript.
 `primary_same_backbone.csv` uses the primary figure's random streams and corrects
 the four Dice endpoints together. Exploratory cross-method intervals use their
 own recorded streams, so Monte Carlo interval endpoints need not be identical
@@ -144,7 +145,7 @@ for an otherwise identical pair of predictions.
 
 ## Reproduce feature and qualitative figures
 
-With authorized local images and the corresponding out-of-fold checkpoints:
+With the datasets and corresponding out-of-fold checkpoints available locally:
 
 ```text
 python -m tce_vasr.feature_ablation --stage all --config configs/feature_ablation.json --cuda-device 0 --output-dir results/feature_export --figure-dir figures/feature
@@ -153,12 +154,11 @@ python -m tce_vasr.qualitative_comparison --config configs/qualitative_compariso
 python -m tce_vasr.qualitative_joint_quantiles --input-dir results/qualitative_comparison_7models --output-dir figures/qualitative --main-figures-only --no-main-notes
 ```
 
-These reproduce manuscript Figure 2 and Figures 5-6. Cases are retained
-illustrations, not randomly sampled evidence; axial/coronal planes use the
-common GT-median rule. Slice Dice is measured over the complete plane, not the
-zoomed ROI. Feature maps use matched local patches rather than stitched volumes.
-Some helper functions remain shared across visualization modules; no extra
-trained models are included by retaining these helpers.
+These commands generate Figure 2 and Figures 5-6. The two illustrative cases,
+ircad_01 and ircad_04, are fixed; axial and coronal planes follow the same
+GT-median rule. The cases were not randomly sampled. Slice Dice is measured
+over the complete plane, not the zoomed ROI. Feature maps use matched local
+patches rather than stitched volumes.
 
 ## Tests and trained weights
 
@@ -166,22 +166,14 @@ trained models are included by retaining these helpers.
 python -m unittest discover -s tests -v
 ```
 
-Weights are separate release assets, not Git source files. Only full-model and
-spatial-only five-fold checkpoint archives are currently available locally.
-All comparative/feature exports without retraining also require the relevant
-other checkpoints; missing assets are NOT silently substituted or fabricated.
-Raw arrays used for local rendering checks are not part of this source archive.
-
-## Publication status
-
-Candidate prepared locally; not yet uploaded. Confirm author authorization,
-repository owner, code license, and any weight/data redistribution conditions
-before making it public. No license has been chosen on the authors' behalf.
-Repository and weight-download URLs are deliberately not invented.
+Checkpoints are not included in the source repository. Regenerating feature
+and qualitative exports requires the corresponding trained checkpoints and
+datasets. The raw image and prediction arrays used for rendering checks are
+also excluded. Checkpoint download links have not yet been added.
 
 ## Third-party attribution
 
 Backbones use MONAI; PlainConvUNet uses dynamic-network-architectures; MedNeXt
-uses the pinned official MIC-DKFZ repository. The setup obtains upstream sources
-rather than vendoring them. Preserve their licenses and citations. A specific
-license for the original VPVR-Net contributions remains to be confirmed.
+uses the pinned MIC-DKFZ repository. The setup script obtains the upstream
+sources; their licenses and citations apply. A license for the original
+VPVR-Net code has not yet been selected.
