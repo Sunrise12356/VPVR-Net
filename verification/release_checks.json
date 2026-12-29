@@ -1,0 +1,27 @@
+{
+  "scope": "Manuscript v34 based on v29; no manuscript edits",
+  "paper_configurations": 9,
+  "training_metadata_records": 45,
+  "raw_evaluation_rows": 3906,
+  "table_1_rounded_values_match": true,
+  "retained_cross_method_holm_values_match": true,
+  "statistical_figure_source_csvs_match": 5,
+  "model_equivalence": "See model_equivalence.json; CPU comparisons and two actual Fold-2 checkpoints",
+  "remaining": [
+    "Full GPU end-to-end training/evaluation not rerun",
+    "License and GitHub repository owner require author confirmation",
+    "Only full/spatial weights presently available locally; remaining weights not bundled",
+    "Current server software capture is not proof of historical environment"
+  ],
+  "retained_model_factory_equivalence": 9,
+  "core_unit_tests_passed": 5,
+  "qualitative_metrics_csvs_match": 3,
+  "feature_render_source_and_limits_match": true,
+  "primary_paired_intervals_match": true,
+  "cli_import_checks": [
+    "train",
+    "evaluate_final"
+  ],
+  "privacy_scan": "No detected local absolute paths, raw images, private keys or common GitHub token patterns in selected release files",
+  "publication_status": "Review candidate only; not uploaded; license and GitHub owner pending"
+}

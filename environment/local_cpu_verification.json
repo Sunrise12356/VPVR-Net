@@ -1,0 +1,15 @@
+{
+  "scope": "Local CPU verification environment, not the historical training environment",
+  "python": "3.13.9",
+  "packages": {
+    "torch": "2.10.0",
+    "monai": "1.5.2",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.6",
+    "dynamic-network-architectures": "0.4.4"
+  },
+  "mednext_verification": "Official local checkout at pinned 0b78ed869fbd1cc2fd38754d2f8519f1b72d43ba; no installation or vendoring",
+  "external_smoke_scope": "Five factory state/output comparisons with 64-cubed CPU input; UNETR test image size overridden, not paper training settings"
+}

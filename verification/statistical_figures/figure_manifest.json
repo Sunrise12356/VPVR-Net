@@ -1,0 +1,85 @@
+{
+  "status": "observed_real_data_only",
+  "analysis_unit": "case-level paired five-fold out-of-fold predictions",
+  "postprocess": "raw",
+  "baseline_variant": "baseline",
+  "candidate_variant": "vasr_vsp",
+  "ablation_variant": "vasr_vsp_no_aux",
+  "paired_cases": 434,
+  "bootstrap": {
+    "method": "case-level nonparametric percentile bootstrap of the paired mean difference",
+    "samples": 20000,
+    "base_seed": 2026,
+    "confidence_interval": "95% percentile"
+  },
+  "inputs": [
+    {
+      "path": "per_case.csv",
+      "sha256": "28edb83ea8bcf8d9ea49595df4950c3c236440db93b54be0ca93627dc7ffd4cb"
+    },
+    {
+      "path": "per_case.csv",
+      "sha256": "e26ad8fa00827a0c97664e6c20d258f046b251df72ebe859cb5af16cfefc7cf2"
+    }
+  ],
+  "outputs": {
+    "figure2": [
+      "verification\\statistical_figures\\Figure2_paired_effects.pdf",
+      "verification\\statistical_figures\\Figure2_paired_effects.svg",
+      "verification\\statistical_figures\\Figure2_paired_effects.png"
+    ],
+    "figure3": [
+      "verification\\statistical_figures\\Figure3_stability_and_heterogeneity.pdf",
+      "verification\\statistical_figures\\Figure3_stability_and_heterogeneity.svg",
+      "verification\\statistical_figures\\Figure3_stability_and_heterogeneity.png"
+    ]
+  },
+  "software": {
+    "python": "3.13.9",
+    "matplotlib": "3.10.6",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3"
+  },
+  "figure2_effects": [
+    {
+      "metric": "dice_liver",
+      "label": "Liver Dice",
+      "n_pairs": 131,
+      "mean_delta": 0.04892664190839695,
+      "ci95_lower": 0.035025678011450394,
+      "ci95_upper": 0.06275034222900763,
+      "bootstrap_samples": 20000,
+      "seed": 4185493514
+    },
+    {
+      "metric": "dice_vessel",
+      "label": "Vessel Dice",
+      "n_pairs": 323,
+      "mean_delta": 0.01862172746130031,
+      "ci95_lower": 0.015306812414860687,
+      "ci95_upper": 0.021935350276315786,
+      "bootstrap_samples": 20000,
+      "seed": 3772449806
+    },
+    {
+      "metric": "dice_tumor",
+      "label": "Tumor Dice",
+      "n_pairs": 434,
+      "mean_delta": 0.08769348721198156,
+      "ci95_lower": 0.07396629251036867,
+      "ci95_upper": 0.10149357455645158,
+      "bootstrap_samples": 20000,
+      "seed": 1505370185
+    },
+    {
+      "metric": "mean_dice",
+      "label": "Mean Dice",
+      "n_pairs": 434,
+      "mean_delta": 0.057783263640552994,
+      "ci95_lower": 0.050224541237903216,
+      "ci95_upper": 0.06541136893145162,
+      "bootstrap_samples": 20000,
+      "seed": 996719543
+    }
+  ]
+}

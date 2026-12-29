@@ -1,0 +1,18 @@
+{
+  "python": "3.10.19 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 16:41:31) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "torch": "2.9.1+cu128",
+    "monai": "1.5.2",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "nibabel": "5.4.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7",
+    "dynamic-network-architectures": "0.4.4",
+    "nnunet-mednext": "not found",
+    "mednextv1": "1.7.0"
+  },
+  "capture_scope": "Current server environment, not verified historical training environment."
+}

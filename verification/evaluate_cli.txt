@@ -1,0 +1,33 @@
+usage: evaluate_final.py [-h] [--runs-dir RUNS_DIR] [--output-dir OUTPUT_DIR]
+                         [--variants [VARIANTS ...]] [--folds [FOLDS ...]]
+                         [--cuda-device CUDA_DEVICE]
+                         [--sw-batch-size SW_BATCH_SIZE]
+                         [--threshold THRESHOLD]
+                         [--postprocess {raw,liver_lcc,liver_lcc_hierarchy} [{raw,liver_lcc,liver_lcc_hierarchy} ...]]
+                         [--hierarchy-margin-mm HIERARCHY_MARGIN_MM]
+                         [--max-cases MAX_CASES] [--overwrite]
+
+Evaluate final 5-fold checkpoints with overlap and boundary metrics.
+
+options:
+  -h, --help            show this help message and exit
+  --runs-dir RUNS_DIR
+  --output-dir OUTPUT_DIR
+  --variants [VARIANTS ...]
+  --folds [FOLDS ...]
+  --cuda-device CUDA_DEVICE
+  --sw-batch-size SW_BATCH_SIZE
+                        Sliding-window batch size. Keep at 1 for 24 GB GPUs
+                        during full-volume evaluation.
+  --threshold THRESHOLD
+  --postprocess {raw,liver_lcc,liver_lcc_hierarchy} [{raw,liver_lcc,liver_lcc_hierarchy} ...]
+                        Post-processing modes scored from each inference: raw;
+                        liver_lcc; or liver_lcc_hierarchy, which also
+                        constrains vessel/tumor predictions to a dilated liver
+                        support.
+  --hierarchy-margin-mm HIERARCHY_MARGIN_MM
+                        Liver-support dilation margin used by
+                        liver_lcc_hierarchy.
+  --max-cases MAX_CASES
+                        Optional smoke-test limit per fold.
+  --overwrite

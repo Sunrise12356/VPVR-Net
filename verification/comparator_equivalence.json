@@ -1,0 +1,70 @@
+{
+  "scope": "CPU model-factory equivalence, not retraining or GPU benchmarking",
+  "tests": [
+    {
+      "variant": "unet3d",
+      "state_and_initialization_equal": true,
+      "logits_max_abs_diff": 0.0,
+      "test_input": [
+        1,
+        1,
+        64,
+        64,
+        64
+      ],
+      "unetr_image_size_override_for_test": false
+    },
+    {
+      "variant": "segresnet",
+      "state_and_initialization_equal": true,
+      "logits_max_abs_diff": 0.0,
+      "test_input": [
+        1,
+        1,
+        64,
+        64,
+        64
+      ],
+      "unetr_image_size_override_for_test": false
+    },
+    {
+      "variant": "nnunetv2",
+      "state_and_initialization_equal": true,
+      "logits_max_abs_diff": 0.0,
+      "test_input": [
+        1,
+        1,
+        64,
+        64,
+        64
+      ],
+      "unetr_image_size_override_for_test": false
+    },
+    {
+      "variant": "unetr",
+      "state_and_initialization_equal": true,
+      "logits_max_abs_diff": 0.0,
+      "test_input": [
+        1,
+        1,
+        64,
+        64,
+        64
+      ],
+      "unetr_image_size_override_for_test": true
+    },
+    {
+      "variant": "mednext_s",
+      "state_and_initialization_equal": true,
+      "logits_max_abs_diff": 0.0,
+      "test_input": [
+        1,
+        1,
+        64,
+        64,
+        64
+      ],
+      "unetr_image_size_override_for_test": false
+    }
+  ]
+}
